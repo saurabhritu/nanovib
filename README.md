@@ -1,7 +1,35 @@
 # NanoVib — Industrial Vibration Monitoring System
 
+![NanoVib project preview: Zephyr nRF52840 edge node, Flutter companion app, and BLE Mesh fleet](docs/media/social-preview.jpg)
+
 An end-to-end industrial vibration monitoring system built around a battery-capable
 nRF52840 edge node, a BLE Mesh / Wi-Fi gateway, and a Flutter companion app.
+
+## Preview
+
+### Flutter companion app
+
+<table>
+  <tr>
+    <td align="center" width="33%"><a href="docs/media/app-live-critical.jpg"><img src="docs/media/app-live-critical.jpg" width="230" alt="Live monitoring screen showing critical RMS velocity, trend and spectrum"></a><br><sub><b>Live monitoring</b></sub></td>
+    <td align="center" width="33%"><a href="docs/media/app-spectrum.jpg"><img src="docs/media/app-spectrum.jpg" width="230" alt="Diagnostic FFT velocity spectrum screen"></a><br><sub><b>Diagnostic spectrum</b></sub></td>
+    <td align="center" width="33%"><a href="docs/media/app-sensors.jpg"><img src="docs/media/app-sensors.jpg" width="230" alt="Onboard sensors screen showing temperature, humidity, pressure, light and proximity"></a><br><sub><b>Onboard sensors</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><a href="docs/media/app-fleet-mesh-warning.jpg"><img src="docs/media/app-fleet-mesh-warning.jpg" width="230" alt="BLE Mesh fleet screen showing a warning state on the connected node"></a><br><sub><b>BLE Mesh fleet — warning</b></sub></td>
+    <td align="center" width="33%"><a href="docs/media/app-fleet-mesh-nominal.jpg"><img src="docs/media/app-fleet-mesh-nominal.jpg" width="230" alt="BLE Mesh fleet screen showing nominal nodes"></a><br><sub><b>BLE Mesh fleet — nominal</b></sub></td>
+    <td align="center" width="33%"><a href="docs/media/app-fleet-mqtt.jpg"><img src="docs/media/app-fleet-mqtt.jpg" width="230" alt="MQTT cloud fleet screen showing gateway and remote node health"></a><br><sub><b>MQTT cloud fleet</b></sub></td>
+  </tr>
+</table>
+
+### Hardware
+
+<table>
+  <tr>
+    <td align="center" width="65%"><a href="docs/media/hardware-node-nano-33-ble-sense.jpg"><img src="docs/media/hardware-node-nano-33-ble-sense.jpg" width="400" alt="Arduino Nano 33 BLE Sense Rev2 edge node on a breadboard"></a><br><sub><b>Arduino Nano 33 BLE Sense Rev2</b> — Zephyr edge node</sub></td>
+    <td align="center" width="35%"><a href="docs/media/hardware-gateway-esp32-s3.jpg"><img src="docs/media/hardware-gateway-esp32-s3.jpg" width="200" alt="Seeed XIAO ESP32-S3 gateway with external BLE antenna"></a><br><sub><b>Seeed XIAO ESP32-S3</b> — ESP-IDF BLE Mesh / Wi-Fi gateway</sub></td>
+  </tr>
+</table>
 
 ## Repository layout
 
