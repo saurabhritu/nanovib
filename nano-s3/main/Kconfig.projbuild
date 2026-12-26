@@ -1,0 +1,33 @@
+menu "NanoVib Mesh + Wi-Fi Gateway"
+
+    config NANOVIB_WIFI_AP_SSID
+        string "SoftAP SSID"
+        default "NanoVib-GW"
+
+    config NANOVIB_WIFI_AP_PASS
+        string "SoftAP Password (min 8 chars, empty = open)"
+        default "nanovib123"
+
+    config NANOVIB_WIFI_STA_ENABLE
+        bool "Also connect to an existing Wi-Fi router (AP+STA mode)"
+        default n
+
+    config NANOVIB_WIFI_STA_SSID
+        string "Router Wi-Fi SSID"
+        depends on NANOVIB_WIFI_STA_ENABLE
+        default ""
+
+    config NANOVIB_WIFI_STA_PASS
+        string "Router Wi-Fi Password"
+        depends on NANOVIB_WIFI_STA_ENABLE
+        default ""
+
+    config NANOVIB_MESH_GROUP_ADDR
+        hex "Default Fleet Group Address"
+        default 0xC001
+
+    config NANOVIB_SELF_PUBLISH_SEC
+        int "Self-heartbeat publish interval (seconds, 0 = off)"
+        default 5
+
+endmenu

@@ -1,0 +1,53 @@
+# ---------------------------------------------------------------------------
+# Build output, caches and generated files
+# ---------------------------------------------------------------------------
+build/
+.gradle/
+.cxx/
+.dart_tool/
+.venv/
+.cache/
+Pods/
+.symlinks/
+ephemeral/
+managed_components/
+__pycache__/
+*.pyc
+*.o
+*.bin
+*.elf
+*.hex
+*.uf2
+*.map
+*.apk
+*.aab
+*.ipa
+*.iml
+
+# Flutter / Dart generated files
+.flutter-plugins-dependencies
+
+# ESP-IDF generated configuration (sdkconfig.defaults is tracked)
+sdkconfig
+sdkconfig.old
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------------------
+# Local secrets and machine-specific files - never commit these
+# ---------------------------------------------------------------------------
+# Copy nano-s3/main/wifi_config.example.h to nano-s3/main/wifi_config.h
+nano-s3/main/wifi_config.h
+.env
+.env.*
+local.properties
+key.properties
+*.jks
+*.keystore
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
